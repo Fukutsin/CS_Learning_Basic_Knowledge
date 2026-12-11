@@ -3,14 +3,12 @@
 最优化（optimization）就是在所有可行的方案中，找出让某个指标最好的那一个。单目标优化指的是这个评价指标只有一个。
 
 **标准形式（standard form）**：
-$$
-\begin{aligned}
+$$\begin{aligned}
 \min_{\mathbf{x}} \quad & f(\mathbf{x}) \\
 \text{s.t.} \quad & g_i(\mathbf{x}) \le 0, \quad i = 1, \dots, m \\
 & h_j(\mathbf{x}) = 0, \quad j = 1, \dots, p \\
 & \mathbf{x} \in \mathcal{X}
-\end{aligned}
-$$
+\end{aligned}$$
 
 | 符号 | 名称 | 含义 | GA 中的对应 |
 | :--- | :--- | :--- | :--- |
