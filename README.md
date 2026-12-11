@@ -33,9 +33,11 @@ $$2^L \ge \frac{2 - (-1)}{0.01} + 1 = 301$$
 
 #### L的推导过程：
 对于连续区间 $[x_{\min}, x_{\max}]$ 和目标精度 $\epsilon$，二进制串长度 $L$ 需满足：
+
 $$2^L - 1 \ge \frac{x_{\max} - x_{\min}}{\epsilon}$$
 
 移项后即为公式形式（两者完全等价）：
+
 $$2^L \ge \frac{x_{\max} - x_{\min}}{\epsilon} + 1 \implies L = \left\lceil \log_2 \left( \frac{x_{\max} - x_{\min}}{\epsilon} + 1 \right) \right\rceil$$
 
 (注：$\lceil \cdot \rceil$ 表示向上取整)
@@ -87,7 +89,8 @@ def to_gray(bits):   # g_i = b_{i-1} XOR b_i
 # 7 → 0100,  8 → 1100   只差 1 位
 ```
 在真正运行格雷码遗传算法时，种群染色体本身存储的就是格雷码（交叉和变异直接作用在格雷码上）。因此，在计算适应度 $f(x)$ 时，我们需要的是它的逆操作（格雷码 $\to$ 标准二进制），再代入之前的 bin_decode 还原成实数 $x$：
-$$\text{染色体（格雷码）} \xrightarrow{\text{gray\_to\_bin}} \text{标准二进制} \xrightarrow{\text{bin\_decode}} \text{实数 } x \xrightarrow{f(x)} \text{适应度}$$
+
+$\text{染色体（格雷码）} \xrightarrow{\text{gray\_to\_bin}} \text{标准二进制} \xrightarrow{\text{bin\_decode}} \text{实数 } x \xrightarrow{f(x)} \text{适应度}$
 
 
 ### 2.2 实数编码（Real-value Encoding）
