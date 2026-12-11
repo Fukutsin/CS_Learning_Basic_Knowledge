@@ -16,7 +16,7 @@
 | 基因型 / 表现型 | 编码串 / 解码后的实际解 |
 | 代（generation） | 一次完整的迭代 |
 
-<img width="2720" height="2200" alt="genetic_algorithm_flowchart" src="[https://github.com/user-attachments/assets/70e33fc4-7535-4bae-9367-2a8728fcc508](https://github.com/user-attachments/assets/70e33fc4-7535-4bae-9367-2a8728fcc508)" />
+<img width="2720" height="2200" alt="genetic_algorithm_flowchart" src="https://github.com/user-attachments/assets/70e33fc4-7535-4bae-9367-2a8728fcc508" />
 
 ## 2. 编码（Encoding）
 
