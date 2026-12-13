@@ -1,6 +1,8 @@
 # CS_Learning_Basic_Knowledge
 
 As a beginner, I learn those knowledge in a very basic way.
+Available version: 中文（Chinese, CN, 中国語）
+Later Soon: English (英文, EN, 英語)；日本語（Japanese，JP, 日语）
 
 ## 目录 Contents
 
